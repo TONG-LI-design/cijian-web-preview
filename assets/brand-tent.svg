@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="630" viewBox="120 190 800 630">
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0" stop-color="#CDBBDD"/>
+      <stop offset="0.52" stop-color="#E0D2E9"/>
+      <stop offset="1" stop-color="#C3B1D7"/>
+    </linearGradient>
+    <linearGradient id="warmth" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#FFE6A7"/>
+      <stop offset="1" stop-color="#F5B870"/>
+    </linearGradient>
+  </defs>
+  <path d="M478 370 C440 433 397 520 359 612 C331 680 311 727 299 751 C383 763 485 767 574 752 C560 648 543 536 520 449 C505 418 491 391 478 370Z" fill="#45384F"/>
+  <path d="M478 424 C443 487 402 588 370 748 C432 757 499 757 559 748 C547 643 532 526 510 449 C499 438 488 429 478 424Z" fill="url(#warmth)"/>
+  <path d="M478 354 C451 394 427 431 407 470 C350 576 300 683 154 752 C202 759 253 761 304 755 C352 701 393 624 429 544 C453 491 471 435 488 383 C486 371 482 361 478 354Z" fill="url(#canvas)"/>
+  <path d="M478 354 C550 383 631 423 704 470 C774 528 837 645 891 738 C850 755 803 764 756 777 C731 788 707 798 680 790 C641 778 610 744 590 703 C566 654 560 593 548 536 C536 475 511 408 478 354Z" fill="url(#canvas)"/>
+  <path d="M478 222V278 M407 254L439 291 M549 254L517 291" fill="none" stroke="#FFE3A0" stroke-width="22" stroke-linecap="round"/>
+</svg>
